@@ -1,0 +1,72 @@
+h1{
+    text-align: center;
+    letter-spacing: 10px;
+    border: 5px solid red;
+    background-color: white;
+    margin: 50px;
+    padding: 15px;
+    font-size: 50px;
+    font-weight: 700;
+    
+    
+}
+p{
+    font-size: 40px;
+    text-align: center;
+
+}
+
+
+
+video{
+    width: 450px;
+    height: 400;
+    cursor: pointer;
+    border-radius: 30px;
+    border-color: red;
+    transition: 0.5;
+    
+}
+video:hover{
+    width: 800px;
+    height: 500;
+}
+
+img{
+    width: 650px;
+    height: 550;
+    text-align: center;
+    cursor: pointer;
+    
+    padding-left: 80px;
+    border-radius: 30px;
+    border-color: red;
+
+    transition: 0.5;
+}
+
+
+
+img:hover{
+    width: 900px;
+    height: 600;
+    text-align: center;
+
+}
+
+h2{
+    text-align: center;
+    letter-spacing: 8px;
+    border: 5px solid red;
+    background-color: white;
+    margin: 40px;
+    padding: 15px;
+    font-size: 30;
+    font-weight: 700;
+    
+    text-transform: uppercase;
+}
+
+h3{
+    font-size: 30px;
+}
